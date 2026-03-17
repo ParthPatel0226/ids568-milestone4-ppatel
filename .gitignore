@@ -1,0 +1,7 @@
+data/ 
+output/ 
+venv311/ 
+__pycache__/ 
+*.pyc 
+run1/ 
+run2/ 
